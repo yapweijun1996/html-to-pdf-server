@@ -1,0 +1,12 @@
+{
+  "name": "html-to-pdf-server",
+  "version": "1.0.0",
+  "description": "Node.js server: POST HTML -> Puppeteer Chromium -> return PDF bytes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  }
+}
